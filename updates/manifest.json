@@ -2,7 +2,7 @@
   "packVersion": "1.1.1",
   "minAppVersion": "1.0.0",
   "notes": "Cập nhật cấu hình AI (custom · deepseek-ai/deepseek-v4.1-flash-1017)",
-  "publishedAt": "2026-11-26T08:47:16.374Z",
+  "publishedAt": "2026-12-07T06:24:43.049Z",
   "files": [
     {
       "path": "tools/extras.js",
